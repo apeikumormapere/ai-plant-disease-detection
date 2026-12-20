@@ -1,0 +1,21 @@
+{
+    "dataset": "Yam Leaf Disease Detection",
+    "source": "Zenodo",
+    "total_images": 1434,
+    "training_images": 1149,
+    "validation_images": 142,
+    "testing_images": 143,
+    "missing_annotations": 0,
+    "malformed_annotations": 0,
+    "invalid_coordinates": 23,
+    "rounding_tolerance": 1e-06,
+    "coordinates_within_tolerance": 23,
+    "unknown_classes": 0,
+    "annotation_classes": {
+        "whole_diseased_leaf": 1597,
+        "brown_spot": 6562,
+        "pest_damage": 604,
+        "anthracnose": 458
+    },
+    "validation_status": "Passed with minor rounding tolerance"
+}
