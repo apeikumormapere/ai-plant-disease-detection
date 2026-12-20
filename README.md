@@ -60,3 +60,69 @@ Computer Science Student
 University of Africa, Toru-Orua, Nigeria
 
 GitHub: https://github.com/apeikumormapere
+
+
+## Model Performance
+
+The project includes trained models for cassava, maize and rice, with ongoing work on yam disease detection.
+
+### Evaluation Highlights
+
+| Crop | Model | Test Accuracy |
+|---|---|---:|
+| Cassava | MobileNetV2 (Fine-tuned) | 69.91% |
+| Maize | MobileNetV2 | 89.51% |
+
+The cassava model improved from 66.54% to 69.91% after fine-tuning.
+
+
+### Evaluation Visualisations
+
+#### Cassava Confusion Matrix
+![Cassava Confusion Matrix](results/cassava_confusion_matrix.png)
+
+#### Fine-Tuned Cassava Confusion Matrix
+![Fine-Tuned Cassava Confusion Matrix](results/cassava_finetuned_confusion_matrix.png)
+
+#### Cassava Original vs Fine-Tuned Recall
+![Cassava Recall Comparison](results/cassava_original_vs_finetuned_recall.png)
+
+#### Maize Confusion Matrix
+![Maize Confusion Matrix](results/maize_confusion_matrix.png)
+
+#### Rice Confusion Matrix
+![Rice Confusion Matrix](results/rice_confusion_matrix.png)
+
+
+### Repository Structure
+
+```text
+ai-plant-disease-detection/
+│
+├── reports/
+│   ├── cassava_model_metadata.json
+│   └── yam_validation_report.json
+│
+├── results/
+│   ├── cassava_confusion_matrix.png
+│   ├── cassava_finetuned_confusion_matrix.png
+│   ├── cassava_original_vs_finetuned_recall.png
+│   ├── maize_confusion_matrix.png
+│   └── rice_confusion_matrix.png
+│
+├── README.md
+└── .gitignore
+```
+
+### Project Status
+
+This is an ongoing practical machine learning project. Development includes dataset preparation, model training, evaluation and improvement across four crops.
+
+### Author
+
+**Apeikumor Mapereotukebena**
+
+Computer Science Student  
+University of Africa, Toru-Orua, Nigeria
+
+GitHub: https://github.com/apeikumormapere
