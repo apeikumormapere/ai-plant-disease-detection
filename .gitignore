@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# API credentials
+kaggle.json
+**/kaggle.json
+.env
+
+# Datasets
+datasets/
+*_raw/
+*.zip
+
+# Model weights
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx
